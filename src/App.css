@@ -1,0 +1,48 @@
+body {
+  background: black;
+  color: white;
+  font-family: Arial;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
+  border-bottom: 1px solid white;
+}
+
+.header a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+.container {
+  width: 400px;
+  margin: 60px auto;
+}
+
+input {
+  width: 100%;
+  background: black;
+  border: none;
+  border-bottom: 1px solid white;
+  padding: 10px;
+  color: white;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 8px 20px;
+  background: white;
+  border: none;
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+}
+
+.success {
+  color: green;
+}
